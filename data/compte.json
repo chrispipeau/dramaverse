@@ -107,6 +107,13 @@
 "videos": 46,
 "date": "28/11/2026",
 "source": "robot"
+},
+{
+"abonnes": 995,
+"jaime": 14675,
+"videos": 46,
+"date": "29/11/2026",
+"source": "robot"
 }
 ]
 }
@@ -114,7 +121,7 @@
 "videos": [
 {
 "titre": "Partie 2 | Elle est sortie défendre sa mère… seule contre toute la bande 😳 Elle …",
-"vues": 3337,
+"vues": 3340,
 "likes": 76,
 "comms": 2,
 "date": "14 nov.",
@@ -125,7 +132,7 @@
 },
 {
 "titre": "Partie 1 : Elle la déteste à la maison… mais touche à sa sœur et t'es mort 😳",
-"vues": 2613,
+"vues": 2616,
 "likes": 43,
 "comms": 1,
 "date": "13 nov.",
@@ -137,7 +144,7 @@
 {
 "titre": "Partie 2 | Elle a enfin cherché sa fille… mais c'était trop tard. Qui est le plu…",
 "vues": 20700,
-"likes": 955,
+"likes": 957,
 "comms": 11,
 "date": "7 nov.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7705475206659247392",
@@ -169,8 +176,8 @@
 },
 {
 "titre": "Partie 1 | Personne ne la regardait… alors elle a disparu. Qui est le plus coupa…",
-"vues": 56200,
-"likes": 1798,
+"vues": 56300,
+"likes": 1799,
 "comms": 22,
 "date": "3 nov.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7703984975384677665",
@@ -279,7 +286,7 @@
 },
 {
 "titre": "Elle a choisi le prénom de SON bébé à sa place. Vous auriez fait quoi ? 👇",
-"vues": 139700,
+"vues": 139800,
 "likes": 4755,
 "comms": 22,
 "date": "24 oct.",
@@ -290,7 +297,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9451,
+"vues": 9453,
 "likes": 321,
 "comms": 6,
 "date": "22 oct.",
@@ -446,7 +453,7 @@
 "titre": "Partie 5 · Le bracelet l'a trahie 😳 La vidéo tourne, la Banane balance tout… et …",
 "vues": 736,
 "likes": 52,
-"comms": 1,
+"comms": 0,
 "date": "9 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7694604567543090464",
 "id": "7694604567543090464",
@@ -498,5 +505,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "28/11/2026 à 23:47"
+"maj": "29/11/2026 à 00:45"
 }
