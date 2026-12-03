@@ -143,6 +143,13 @@
 "estime": true,
 "date": "03/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1017,
+"jaime": 14941,
+"videos": 48,
+"date": "04/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -150,7 +157,7 @@
 "videos": [
 {
 "titre": "Partie 2 | Elle est sortie défendre sa mère… seule contre toute la bande 😳 Elle …",
-"vues": 3382,
+"vues": 3383,
 "likes": 76,
 "comms": 2,
 "date": "14 nov.",
@@ -183,7 +190,7 @@
 },
 {
 "titre": "Elle a volé la jeunesse de sa fille… puis son mari. Le pire, c'est la mère ou le…",
-"vues": 2879,
+"vues": 2882,
 "likes": 64,
 "comms": 1,
 "date": "5 nov.",
@@ -227,7 +234,7 @@
 },
 {
 "titre": "Elle a piqué le mari de sa fille… et sa fille était dans la salle. Quel conseil …",
-"vues": 1398,
+"vues": 1399,
 "likes": 32,
 "comms": 1,
 "date": "1 nov.",
@@ -238,7 +245,7 @@
 },
 {
 "titre": "Elle a donné un rein à son mari. Sa meilleure amie avait tout calculé. Vous feri…",
-"vues": 2325,
+"vues": 2326,
 "likes": 67,
 "comms": 1,
 "date": "31 oct.",
@@ -326,7 +333,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9516,
+"vues": 9519,
 "likes": 323,
 "comms": 6,
 "date": "22 oct.",
@@ -482,7 +489,7 @@
 "titre": "Partie 5 · Le bracelet l'a trahie 😳 La vidéo tourne, la Banane balance tout… et …",
 "vues": 740,
 "likes": 52,
-"comms": 1,
+"comms": 0,
 "date": "9 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7694604567543090464",
 "id": "7694604567543090464",
@@ -534,5 +541,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "03/12/2026 à 22:08"
+"maj": "04/12/2026 à 00:50"
 }
