@@ -1,2 +1,2 @@
-profil: {'abonnes': 1016, 'jaime': 14932, 'videos': 48}
+profil: None
 vidéos relues: 35/35
