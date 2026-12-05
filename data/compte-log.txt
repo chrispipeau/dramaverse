@@ -1,3 +1,3 @@
-profil: {'abonnes': 1026, 'jaime': 15090, 'videos': 49}
-7695005319545490720: erreur KeyError
+profil: {'abonnes': 1028, 'jaime': 15097, 'videos': 49}
+7696185924882877728: erreur TimeoutError
 vidéos relues: 34/35
