@@ -152,8 +152,8 @@
 "source": "robot"
 },
 {
-"abonnes": 1023,
-"jaime": 15053,
+"abonnes": 1024,
+"jaime": 15058,
 "videos": 49,
 "date": "05/12/2026",
 "source": "robot"
@@ -340,7 +340,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9545,
+"vues": 9548,
 "likes": 324,
 "comms": 6,
 "date": "22 oct.",
@@ -363,7 +363,7 @@
 {
 "titre": "Il s'est dénoncé tout seul… Coupable ou pas ? 👇",
 "vues": 16200,
-"likes": 202,
+"likes": 203,
 "comms": 1,
 "date": "20 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7698778397073345825",
@@ -496,7 +496,7 @@
 "titre": "Partie 5 · Le bracelet l'a trahie 😳 La vidéo tourne, la Banane balance tout… et …",
 "vues": 741,
 "likes": 52,
-"comms": 1,
+"comms": 0,
 "date": "9 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7694604567543090464",
 "id": "7694604567543090464",
@@ -548,5 +548,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "05/12/2026 à 06:11"
+"maj": "05/12/2026 à 08:15"
 }
