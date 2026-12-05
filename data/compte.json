@@ -152,8 +152,8 @@
 "source": "robot"
 },
 {
-"abonnes": 1025,
-"jaime": 15070,
+"abonnes": 1026,
+"jaime": 15076,
 "videos": 49,
 "date": "05/12/2026",
 "source": "robot"
@@ -164,7 +164,7 @@
 "videos": [
 {
 "titre": "Partie 2 | Elle est sortie défendre sa mère… seule contre toute la bande 😳 Elle …",
-"vues": 3394,
+"vues": 3396,
 "likes": 76,
 "comms": 2,
 "date": "14 nov.",
@@ -175,7 +175,7 @@
 },
 {
 "titre": "Partie 1 : Elle la déteste à la maison… mais touche à sa sœur et t'es mort 😳",
-"vues": 2644,
+"vues": 2645,
 "likes": 43,
 "comms": 1,
 "date": "13 nov.",
@@ -263,7 +263,7 @@
 },
 {
 "titre": "Sa meilleure amie a acheté SA robe de mariée… et l'a portée à son mariage 👇",
-"vues": 2692,
+"vues": 2693,
 "likes": 68,
 "comms": 1,
 "date": "30 oct.",
@@ -496,7 +496,7 @@
 "titre": "Partie 5 · Le bracelet l'a trahie 😳 La vidéo tourne, la Banane balance tout… et …",
 "vues": 741,
 "likes": 52,
-"comms": 0,
+"comms": 1,
 "date": "9 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7694604567543090464",
 "id": "7694604567543090464",
@@ -548,5 +548,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "05/12/2026 à 10:57"
+"maj": "05/12/2026 à 11:57"
 }
