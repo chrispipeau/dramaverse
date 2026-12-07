@@ -171,6 +171,13 @@
 "videos": 50,
 "date": "07/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1040,
+"jaime": 15211,
+"videos": 50,
+"date": "08/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -344,7 +351,7 @@
 {
 "titre": "Elle a choisi le prénom de SON bébé à sa place. Vous auriez fait quoi ? 👇",
 "vues": 141000,
-"likes": 4810,
+"likes": 4812,
 "comms": 22,
 "date": "24 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7700194689776962848",
@@ -354,7 +361,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9590,
+"vues": 9591,
 "likes": 324,
 "comms": 6,
 "date": "22 oct.",
@@ -562,5 +569,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "07/12/2026 à 23:04"
+"maj": "08/12/2026 à 00:10"
 }
