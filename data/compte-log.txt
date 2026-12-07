@@ -1,3 +1,2 @@
 profil: {'abonnes': 1039, 'jaime': 15198, 'videos': 50}
-7699519465666481440: erreur KeyError
-vidéos relues: 34/35
+vidéos relues: 35/35
