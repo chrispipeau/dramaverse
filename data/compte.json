@@ -199,6 +199,13 @@
 "videos": 52,
 "date": "11/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1070,
+"jaime": 15659,
+"videos": 52,
+"date": "12/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -262,7 +269,7 @@
 {
 "titre": "Partie 1 | Personne ne la regardait… alors elle a disparu. Qui est le plus coupa…",
 "vues": 57400,
-"likes": 1834,
+"likes": 1836,
 "comms": 22,
 "date": "3 nov.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7703984975384677665",
@@ -305,8 +312,8 @@
 },
 {
 "titre": "Sa meilleure amie a acheté SA robe de mariée… et l'a portée à son mariage 👇",
-"vues": 2764,
-"likes": 72,
+"vues": 2765,
+"likes": 73,
 "comms": 1,
 "date": "30 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7702511548832550177",
@@ -382,7 +389,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9630,
+"vues": 9633,
 "likes": 326,
 "comms": 6,
 "date": "22 oct.",
@@ -404,7 +411,7 @@
 },
 {
 "titre": "Il s'est dénoncé tout seul… Coupable ou pas ? 👇",
-"vues": 18900,
+"vues": 19000,
 "likes": 208,
 "comms": 1,
 "date": "20 oct.",
@@ -471,7 +478,7 @@
 {
 "titre": "Sécher l'anniv de belle-maman pour le mariage de son pote… Team Coco ou Team Myr…",
 "vues": 36100,
-"likes": 984,
+"likes": 985,
 "comms": 7,
 "date": "14 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7696545777476177185",
@@ -538,7 +545,7 @@
 "titre": "Partie 5 · Le bracelet l'a trahie 😳 La vidéo tourne, la Banane balance tout… et …",
 "vues": 743,
 "likes": 52,
-"comms": 1,
+"comms": 0,
 "date": "9 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7694604567543090464",
 "id": "7694604567543090464",
@@ -590,5 +597,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "11/12/2026 à 22:13"
+"maj": "12/12/2026 à 00:13"
 }
