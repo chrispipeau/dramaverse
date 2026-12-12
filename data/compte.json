@@ -206,6 +206,13 @@
 "videos": 52,
 "date": "12/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1075,
+"jaime": 15715,
+"videos": 52,
+"date": "13/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -213,7 +220,7 @@
 "videos": [
 {
 "titre": "Partie 2 | Elle est sortie défendre sa mère… seule contre toute la bande 😳 Elle …",
-"vues": 3445,
+"vues": 3446,
 "likes": 78,
 "comms": 2,
 "date": "14 nov.",
@@ -312,7 +319,7 @@
 },
 {
 "titre": "Sa meilleure amie a acheté SA robe de mariée… et l'a portée à son mariage 👇",
-"vues": 2773,
+"vues": 2775,
 "likes": 73,
 "comms": 1,
 "date": "30 oct.",
@@ -356,7 +363,7 @@
 },
 {
 "titre": "Elle a fait passer une peluche pour son bébé… et elle l'a payé cher. Bien fait p…",
-"vues": 3364,
+"vues": 3365,
 "likes": 89,
 "comms": 1,
 "date": "26 oct.",
@@ -389,7 +396,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9641,
+"vues": 9642,
 "likes": 327,
 "comms": 6,
 "date": "22 oct.",
@@ -411,8 +418,8 @@
 },
 {
 "titre": "Il s'est dénoncé tout seul… Coupable ou pas ? 👇",
-"vues": 19800,
-"likes": 212,
+"vues": 19900,
+"likes": 213,
 "comms": 1,
 "date": "20 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7698778397073345825",
@@ -545,7 +552,7 @@
 "titre": "Partie 5 · Le bracelet l'a trahie 😳 La vidéo tourne, la Banane balance tout… et …",
 "vues": 743,
 "likes": 52,
-"comms": 0,
+"comms": 1,
 "date": "9 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7694604567543090464",
 "id": "7694604567543090464",
@@ -597,5 +604,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "12/12/2026 à 22:07"
+"maj": "13/12/2026 à 00:03"
 }
