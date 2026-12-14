@@ -213,6 +213,13 @@
 "videos": 53,
 "date": "13/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1081,
+"jaime": 15787,
+"videos": 53,
+"date": "14/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -341,7 +348,7 @@
 },
 {
 "titre": "Il pensait que la fourrière ne viendrait jamais 🚨 Poire a bien fait de l'appeler…",
-"vues": 2998,
+"vues": 2999,
 "likes": 42,
 "comms": 3,
 "date": "28 oct.",
@@ -385,7 +392,7 @@
 },
 {
 "titre": "Elle a choisi le prénom de SON bébé à sa place. Vous auriez fait quoi ? 👇",
-"vues": 141200,
+"vues": 141300,
 "likes": 4819,
 "comms": 22,
 "date": "24 oct.",
@@ -396,7 +403,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9675,
+"vues": 9679,
 "likes": 328,
 "comms": 6,
 "date": "22 oct.",
@@ -552,7 +559,7 @@
 "titre": "Partie 5 · Le bracelet l'a trahie 😳 La vidéo tourne, la Banane balance tout… et …",
 "vues": 747,
 "likes": 52,
-"comms": 1,
+"comms": 0,
 "date": "9 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7694604567543090464",
 "id": "7694604567543090464",
@@ -604,5 +611,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "13/12/2026 à 23:11"
+"maj": "14/12/2026 à 01:02"
 }
