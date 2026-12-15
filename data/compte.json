@@ -220,6 +220,13 @@
 "videos": 53,
 "date": "14/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1081,
+"jaime": 15817,
+"videos": 53,
+"date": "15/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -227,7 +234,7 @@
 "videos": [
 {
 "titre": "Partie 2 | Elle est sortie défendre sa mère… seule contre toute la bande 😳 Elle …",
-"vues": 3457,
+"vues": 3458,
 "likes": 78,
 "comms": 2,
 "date": "14 nov.",
@@ -271,7 +278,7 @@
 },
 {
 "titre": "Ils ont tous couru après le dernier chargeur du monde… 😳 Vous auriez fait quoi à…",
-"vues": 2238,
+"vues": 2239,
 "likes": 38,
 "comms": 0,
 "date": "4 nov.",
@@ -304,7 +311,7 @@
 },
 {
 "titre": "Elle a piqué le mari de sa fille… et sa fille était dans la salle. Quel conseil …",
-"vues": 1422,
+"vues": 1423,
 "likes": 32,
 "comms": 1,
 "date": "1 nov.",
@@ -315,7 +322,7 @@
 },
 {
 "titre": "Elle a donné un rein à son mari. Sa meilleure amie avait tout calculé. Vous feri…",
-"vues": 2351,
+"vues": 2352,
 "likes": 69,
 "comms": 1,
 "date": "31 oct.",
@@ -326,7 +333,7 @@
 },
 {
 "titre": "Sa meilleure amie a acheté SA robe de mariée… et l'a portée à son mariage 👇",
-"vues": 2790,
+"vues": 2791,
 "likes": 73,
 "comms": 1,
 "date": "30 oct.",
@@ -370,7 +377,7 @@
 },
 {
 "titre": "Elle a fait passer une peluche pour son bébé… et elle l'a payé cher. Bien fait p…",
-"vues": 3366,
+"vues": 3367,
 "likes": 89,
 "comms": 1,
 "date": "26 oct.",
@@ -403,7 +410,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9696,
+"vues": 9704,
 "likes": 329,
 "comms": 6,
 "date": "22 oct.",
@@ -425,7 +432,7 @@
 },
 {
 "titre": "Il s'est dénoncé tout seul… Coupable ou pas ? 👇",
-"vues": 20600,
+"vues": 20800,
 "likes": 214,
 "comms": 1,
 "date": "20 oct.",
@@ -492,7 +499,7 @@
 {
 "titre": "Sécher l'anniv de belle-maman pour le mariage de son pote… Team Coco ou Team Myr…",
 "vues": 36200,
-"likes": 985,
+"likes": 986,
 "comms": 7,
 "date": "14 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7696545777476177185",
@@ -557,9 +564,9 @@
 },
 {
 "titre": "Partie 5 · Le bracelet l'a trahie 😳 La vidéo tourne, la Banane balance tout… et …",
-"vues": 747,
+"vues": 748,
 "likes": 52,
-"comms": 1,
+"comms": 0,
 "date": "9 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7694604567543090464",
 "id": "7694604567543090464",
@@ -611,5 +618,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "14/12/2026 à 23:08"
+"maj": "15/12/2026 à 17:43"
 }
