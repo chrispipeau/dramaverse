@@ -262,6 +262,13 @@
 "videos": 53,
 "date": "20/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1085,
+"jaime": 15872,
+"videos": 53,
+"date": "21/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -412,7 +419,7 @@
 },
 {
 "titre": "Elle a fait passer une peluche pour son bébé… et elle l'a payé cher. Bien fait p…",
-"vues": 3390,
+"vues": 3391,
 "likes": 89,
 "comms": 1,
 "date": "26 oct.",
@@ -445,7 +452,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9760,
+"vues": 9761,
 "likes": 332,
 "comms": 6,
 "date": "22 oct.",
@@ -468,7 +475,7 @@
 {
 "titre": "Il s'est dénoncé tout seul… Coupable ou pas ? 👇",
 "vues": 22900,
-"likes": 224,
+"likes": 225,
 "comms": 1,
 "date": "20 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7698778397073345825",
@@ -653,5 +660,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "20/12/2026 à 23:17"
+"maj": "21/12/2026 à 02:58"
 }
