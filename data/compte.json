@@ -269,6 +269,13 @@
 "videos": 53,
 "date": "21/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1085,
+"jaime": 15882,
+"videos": 53,
+"date": "22/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -276,7 +283,7 @@
 "videos": [
 {
 "titre": "Partie 2 | Elle est sortie défendre sa mère… seule contre toute la bande 😳 Elle …",
-"vues": 3463,
+"vues": 3464,
 "likes": 78,
 "comms": 2,
 "date": "14 nov.",
@@ -309,7 +316,7 @@
 },
 {
 "titre": "Elle a volé la jeunesse de sa fille… puis son mari. Le pire, c'est la mère ou le…",
-"vues": 2927,
+"vues": 2928,
 "likes": 66,
 "comms": 1,
 "date": "5 nov.",
@@ -353,7 +360,7 @@
 },
 {
 "titre": "Elle a piqué le mari de sa fille… et sa fille était dans la salle. Quel conseil …",
-"vues": 1424,
+"vues": 1426,
 "likes": 32,
 "comms": 1,
 "date": "1 nov.",
@@ -375,7 +382,7 @@
 },
 {
 "titre": "Sa meilleure amie a acheté SA robe de mariée… et l'a portée à son mariage 👇",
-"vues": 2817,
+"vues": 2819,
 "likes": 75,
 "comms": 2,
 "date": "30 oct.",
@@ -419,7 +426,7 @@
 },
 {
 "titre": "Elle a fait passer une peluche pour son bébé… et elle l'a payé cher. Bien fait p…",
-"vues": 3402,
+"vues": 3404,
 "likes": 89,
 "comms": 1,
 "date": "26 oct.",
@@ -452,7 +459,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9765,
+"vues": 9767,
 "likes": 333,
 "comms": 6,
 "date": "22 oct.",
@@ -474,8 +481,8 @@
 },
 {
 "titre": "Il s'est dénoncé tout seul… Coupable ou pas ? 👇",
-"vues": 23300,
-"likes": 228,
+"vues": 23400,
+"likes": 229,
 "comms": 1,
 "date": "20 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7698778397073345825",
@@ -660,5 +667,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "21/12/2026 à 19:51"
+"maj": "22/12/2026 à 02:19"
 }
