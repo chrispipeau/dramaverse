@@ -276,6 +276,13 @@
 "videos": 53,
 "date": "22/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1087,
+"jaime": 15893,
+"videos": 53,
+"date": "23/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -371,7 +378,7 @@
 },
 {
 "titre": "Elle a donné un rein à son mari. Sa meilleure amie avait tout calculé. Vous feri…",
-"vues": 2363,
+"vues": 2364,
 "likes": 70,
 "comms": 1,
 "date": "31 oct.",
@@ -382,7 +389,7 @@
 },
 {
 "titre": "Sa meilleure amie a acheté SA robe de mariée… et l'a portée à son mariage 👇",
-"vues": 2823,
+"vues": 2824,
 "likes": 75,
 "comms": 2,
 "date": "30 oct.",
@@ -426,7 +433,7 @@
 },
 {
 "titre": "Elle a fait passer une peluche pour son bébé… et elle l'a payé cher. Bien fait p…",
-"vues": 3416,
+"vues": 3418,
 "likes": 89,
 "comms": 1,
 "date": "26 oct.",
@@ -459,7 +466,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9776,
+"vues": 9777,
 "likes": 333,
 "comms": 6,
 "date": "22 oct.",
@@ -481,9 +488,9 @@
 },
 {
 "titre": "Il s'est dénoncé tout seul… Coupable ou pas ? 👇",
-"vues": 23800,
-"likes": 232,
-"comms": 1,
+"vues": 23900,
+"likes": 233,
+"comms": 0,
 "date": "20 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7698778397073345825",
 "id": "7698778397073345825",
@@ -667,5 +674,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "22/12/2026 à 22:53"
+"maj": "23/12/2026 à 03:11"
 }
