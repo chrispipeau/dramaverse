@@ -283,6 +283,13 @@
 "videos": 53,
 "date": "23/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1086,
+"jaime": 15900,
+"videos": 53,
+"date": "24/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -466,7 +473,7 @@
 },
 {
 "titre": "Il l'a défendue… elle en a profité 😳 Clémentine est allée trop loin ? 👇",
-"vues": 9786,
+"vues": 9788,
 "likes": 334,
 "comms": 6,
 "date": "22 oct.",
@@ -622,7 +629,7 @@
 "titre": "Partie 5 · Le bracelet l'a trahie 😳 La vidéo tourne, la Banane balance tout… et …",
 "vues": 751,
 "likes": 52,
-"comms": 1,
+"comms": 0,
 "date": "9 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7694604567543090464",
 "id": "7694604567543090464",
@@ -674,5 +681,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "23/12/2026 à 23:50"
+"maj": "24/12/2026 à 04:10"
 }
