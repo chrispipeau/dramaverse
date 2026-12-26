@@ -1,14 +1,2 @@
-profil: {'abonnes': 1090, 'jaime': 15919, 'videos': 53}
-7696912587656645921: erreur KeyError
-7696545777476177185: erreur KeyError
-7696185924882877728: erreur KeyError
-7695808621086641440: erreur KeyError
-7695439649384320289: erreur KeyError
-7695017043019451681: erreur KeyError
-7695005319545490720: erreur KeyError
-7694604567543090464: erreur KeyError
-7693505358274235681: erreur KeyError
-7692906527342087457: erreur KeyError
-7692390906292423968: erreur KeyError
-7692090033158769953: erreur KeyError
-vidéos relues: 23/35
+profil: {'abonnes': 1090, 'jaime': 15920, 'videos': 53}
+vidéos relues: 35/35
