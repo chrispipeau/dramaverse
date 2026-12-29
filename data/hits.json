@@ -1,5 +1,5 @@
 {
-"maj": "28/12/2026",
+"maj": "29/12/2026",
 "hits": [
 {
 "id": "juicy-glacier-secret",
@@ -12,7 +12,7 @@
 "date": "05/10/2026",
 "duree": 99,
 "likes": 208700,
-"comms": 1332,
+"comms": 1333,
 "partages": 1744,
 "resume": "Un glacier cache un secret, d'après la légende (épisode 6 d'une série). Je n'ai pas vu la vidéo.",
 "note": "Épisode 6 d'une série.",
@@ -21,10 +21,6 @@
 "img": "thumbs/juicy-glacier-secret.jpg",
 "hist": [
 [
-"2026-11-29",
-2900000
-],
-[
 "2026-11-30",
 3000000
 ],
@@ -138,6 +134,10 @@
 ],
 [
 "2026-12-28",
+3200000
+],
+[
+"2026-12-29",
 3200000
 ]
 ]
@@ -145,25 +145,21 @@
 {
 "id": "juicy-pere-patronne-ep1",
 "titre": "Le père de la patronne (épisode 1)",
-"vues": 3.0,
+"vues": 3.1,
 "niche": "Fruits",
 "humeur": "Drame",
 "fruits": 4,
 "compte": "@juicydrama07",
 "date": "16/10/2026",
-"likes": 275700,
-"comms": 4389,
-"partages": 2585,
+"likes": 277400,
+"comms": 4400,
+"partages": 2602,
 "resume": "Premier épisode de la même histoire, d'après la légende. Je n'ai pas vu la vidéo.",
 "note": "Série ; durée non lue.",
 "lien": "https://www.tiktok.com/@juicydrama07/video/7697236409513430305",
 "statut": "À regarder",
 "img": "thumbs/juicy-pere-patronne-ep1.jpg",
 "hist": [
-[
-"2026-11-29",
-2300000
-],
 [
 "2026-11-30",
 2300000
@@ -279,6 +275,10 @@
 [
 "2026-12-28",
 3000000
+],
+[
+"2026-12-29",
+3100000
 ]
 ]
 },
@@ -292,19 +292,15 @@
 "compte": "@juicydrama07",
 "date": "21/10/2026",
 "duree": 276,
-"likes": 367400,
-"comms": 5802,
-"partages": 4158,
+"likes": 367800,
+"comms": 5809,
+"partages": 4161,
 "resume": "Histoire de fruits française autour du père de la patronne, d'après la légende. Je n'ai pas vu la vidéo.",
 "note": "Série (épisode 1 aussi dans la banque) ; version longue 4 min 36 : on garde tout, en suites si ça marche.",
 "lien": "https://www.tiktok.com/@juicydrama07/video/7699038952908541216",
 "statut": "À regarder",
 "img": "thumbs/juicy-pere-patronne-long.jpg",
 "hist": [
-[
-"2026-11-29",
-2600000
-],
 [
 "2026-11-30",
 2600000
@@ -419,6 +415,10 @@
 ],
 [
 "2026-12-28",
+2900000
+],
+[
+"2026-12-29",
 2900000
 ]
 ]
@@ -442,10 +442,6 @@
 "img": "thumbs/qlap-amour-argent.jpg",
 "hist": [
 [
-"2026-11-29",
-4800000
-],
-[
 "2026-11-30",
 4800000
 ],
@@ -559,6 +555,10 @@
 ],
 [
 "2026-12-28",
+4800000
+],
+[
+"2026-12-29",
 4800000
 ]
 ]
@@ -582,10 +582,6 @@
 "img": "thumbs/qlap-epilation.jpg",
 "hist": [
 [
-"2026-11-29",
-3400000
-],
-[
 "2026-11-30",
 3400000
 ],
@@ -699,6 +695,10 @@
 ],
 [
 "2026-12-28",
+3400000
+],
+[
+"2026-12-29",
 3400000
 ]
 ]
@@ -1063,10 +1063,6 @@
 "img": "thumbs/qlap-mere-meilleure-vie-1.jpg",
 "hist": [
 [
-"2026-11-29",
-5100000
-],
-[
 "2026-11-30",
 5100000
 ],
@@ -1180,6 +1176,10 @@
 ],
 [
 "2026-12-28",
+5100000
+],
+[
+"2026-12-29",
 5100000
 ]
 ]
@@ -1204,10 +1204,6 @@
 "img": "thumbs/qlap-mere-meilleure-vie-2.jpg",
 "hist": [
 [
-"2026-11-29",
-2200000
-],
-[
 "2026-11-30",
 2200000
 ],
@@ -1321,6 +1317,10 @@
 ],
 [
 "2026-12-28",
+2200000
+],
+[
+"2026-12-29",
 2200000
 ]
 ]
@@ -1342,10 +1342,6 @@
 "note": "Série : on fait la partie 1 en entier, la suite si ça marche.",
 "hist": [
 [
-"2026-11-29",
-81100000
-],
-[
 "2026-11-30",
 81100000
 ],
@@ -1460,10 +1456,14 @@
 [
 "2026-12-28",
 81200000
+],
+[
+"2026-12-29",
+81200000
 ]
 ],
 "comms": 14800,
-"partages": 348300,
+"partages": 348400,
 "img": "thumbs/mommyyame1-p1.jpg"
 },
 {
@@ -1482,10 +1482,6 @@
 "source": "TrendStudio, 15/11/2026",
 "hist": [
 [
-"2026-11-29",
-80700000
-],
-[
 "2026-11-30",
 80700000
 ],
@@ -1600,9 +1596,13 @@
 [
 "2026-12-28",
 80700000
+],
+[
+"2026-12-29",
+80700000
 ]
 ],
-"comms": 7822,
+"comms": 7818,
 "partages": 58900,
 "img": "thumbs/kurzdrama-fruitstory.jpg"
 },
@@ -1623,10 +1623,6 @@
 "note": "Peu de likes pour les vues (83 K) : à regarder avant de choisir.",
 "hist": [
 [
-"2026-11-29",
-25700000
-],
-[
 "2026-11-30",
 25700000
 ],
@@ -1741,6 +1737,10 @@
 [
 "2026-12-28",
 25700000
+],
+[
+"2026-12-29",
+25700000
 ]
 ],
 "comms": 1900,
@@ -1750,7 +1750,7 @@
 {
 "id": "happygap24-drama",
 "titre": "Drame de fruits (@happygap24)",
-"vues": 36.8,
+"vues": 36.9,
 "niche": "Fruits",
 "humeur": "Drame",
 "fruits": 5,
@@ -1763,10 +1763,6 @@
 "source": "TrendStudio, 15/11/2026",
 "note": "🔥 Postée il y a 3 jours, 292 K vues/heure : la plus chaude du moment.",
 "hist": [
-[
-"2026-11-29",
-33400000
-],
 [
 "2026-11-30",
 33900000
@@ -1882,10 +1878,14 @@
 [
 "2026-12-28",
 36800000
+],
+[
+"2026-12-29",
+36900000
 ]
 ],
-"comms": 5570,
-"partages": 59900,
+"comms": 5622,
+"partages": 60000,
 "img": "thumbs/happygap24-drama.jpg"
 },
 {
@@ -1897,16 +1897,12 @@
 "fruits": 5,
 "compte": "@fruitydrama113",
 "date": "03/10/2026",
-"likes": 901600,
+"likes": 902400,
 "resume": "Histoire triste de fruits IA (#sadstory). D'après la légende ; je n'ai pas encore vu la vidéo.",
 "lien": "https://www.tiktok.com/@fruitydrama113/video/7692517256760233238",
 "statut": "À regarder",
 "source": "TrendStudio, 15/11/2026",
 "hist": [
-[
-"2026-11-29",
-18000000
-],
 [
 "2026-11-30",
 18200000
@@ -2022,16 +2018,20 @@
 [
 "2026-12-28",
 20100000
+],
+[
+"2026-12-29",
+20100000
 ]
 ],
-"comms": 2485,
-"partages": 60800,
+"comms": 2489,
+"partages": 60900,
 "img": "thumbs/fruitydrama113-magic.jpg"
 },
 {
 "id": "frutasia-trem",
 "titre": "Quel train étrange ! (@frutasiaoficial)",
-"vues": 21.4,
+"vues": 21.5,
 "niche": "Fruits",
 "humeur": "Comédie absurde",
 "fruits": 5,
@@ -2043,10 +2043,6 @@
 "statut": "À regarder",
 "source": "TrendStudio, 15/11/2026",
 "hist": [
-[
-"2026-11-29",
-19200000
-],
 [
 "2026-11-30",
 19300000
@@ -2162,10 +2158,14 @@
 [
 "2026-12-28",
 21400000
+],
+[
+"2026-12-29",
+21500000
 ]
 ],
 "comms": 11900,
-"partages": 156800,
+"partages": 157200,
 "img": "thumbs/frutasia-trem.jpg"
 },
 {
@@ -2183,10 +2183,6 @@
 "statut": "À regarder",
 "source": "TrendStudio, 15/11/2026",
 "hist": [
-[
-"2026-11-29",
-14500000
-],
 [
 "2026-11-30",
 14500000
@@ -2302,6 +2298,10 @@
 [
 "2026-12-28",
 14600000
+],
+[
+"2026-12-29",
+14600000
 ]
 ],
 "comms": 2771,
@@ -2324,10 +2324,6 @@
 "source": "TrendStudio, 15/11/2026",
 "note": "🔥 Postée il y a 4 jours, 140 K vues/heure.",
 "hist": [
-[
-"2026-11-29",
-20200000
-],
 [
 "2026-11-30",
 20600000
@@ -2443,10 +2439,14 @@
 [
 "2026-12-28",
 25000000
+],
+[
+"2026-12-29",
+25000000
 ]
 ],
-"comms": 5098,
-"partages": 40600,
+"comms": 5151,
+"partages": 40800,
 "img": "thumbs/lencecool-famille.jpg"
 },
 {
@@ -2464,10 +2464,6 @@
 "statut": "À regarder",
 "source": "TrendStudio, 15/11/2026",
 "hist": [
-[
-"2026-11-29",
-12400000
-],
 [
 "2026-11-30",
 12400000
@@ -2582,6 +2578,10 @@
 ],
 [
 "2026-12-28",
+12400000
+],
+[
+"2026-12-29",
 12400000
 ]
 ],
@@ -2605,10 +2605,6 @@
 "source": "TrendStudio, 15/11/2026",
 "hist": [
 [
-"2026-11-29",
-27100000
-],
-[
 "2026-11-30",
 27100000
 ],
@@ -2722,6 +2718,10 @@
 ],
 [
 "2026-12-28",
+27200000
+],
+[
+"2026-12-29",
 27200000
 ]
 ],
@@ -2885,10 +2885,6 @@
 "source": "TrendStudio, 15/11/2026",
 "hist": [
 [
-"2026-11-29",
-16600000
-],
-[
 "2026-11-30",
 16900000
 ],
@@ -3003,10 +2999,14 @@
 [
 "2026-12-28",
 18500000
+],
+[
+"2026-12-29",
+18500000
 ]
 ],
-"comms": 7558,
-"partages": 30100,
+"comms": 7568,
+"partages": 30200,
 "img": "thumbs/usaifruit-novel.jpg"
 },
 {
@@ -3025,10 +3025,6 @@
 "source": "TrendStudio, 15/11/2026",
 "note": "Série : partie 1 en entier, suite si ça marche.",
 "hist": [
-[
-"2026-11-29",
-13500000
-],
 [
 "2026-11-30",
 13500000
@@ -3144,6 +3140,10 @@
 [
 "2026-12-28",
 13500000
+],
+[
+"2026-12-29",
+13500000
 ]
 ],
 "comms": 5199,
@@ -3247,10 +3247,6 @@
 "source": "TrendStudio, 15/11/2026",
 "note": "Postée il y a 5 jours.",
 "hist": [
-[
-"2026-11-29",
-15200000
-],
 [
 "2026-11-30",
 15200000
@@ -3366,9 +3362,13 @@
 [
 "2026-12-28",
 15800000
+],
+[
+"2026-12-29",
+15800000
 ]
 ],
-"comms": 1837,
+"comms": 1836,
 "partages": 32500,
 "img": "thumbs/wagner-iastory.jpg"
 },
@@ -3388,10 +3388,6 @@
 "source": "TrendStudio, 15/11/2026",
 "note": "Série : partie 1 en entier, suite si ça marche.",
 "hist": [
-[
-"2026-11-29",
-11700000
-],
 [
 "2026-11-30",
 11800000
@@ -3507,9 +3503,13 @@
 [
 "2026-12-28",
 12200000
+],
+[
+"2026-12-29",
+12200000
 ]
 ],
-"comms": 7232,
+"comms": 7244,
 "partages": 112200,
 "img": "thumbs/frutita-secrets-p1.jpg"
 },
@@ -3528,10 +3528,6 @@
 "statut": "À regarder",
 "source": "TrendStudio, 15/11/2026",
 "hist": [
-[
-"2026-11-29",
-12500000
-],
 [
 "2026-11-30",
 12500000
@@ -3646,6 +3642,10 @@
 ],
 [
 "2026-12-28",
+12500000
+],
+[
+"2026-12-29",
 12500000
 ]
 ],
@@ -3669,10 +3669,6 @@
 "source": "TrendStudio, 15/11/2026",
 "hist": [
 [
-"2026-11-29",
-12100000
-],
-[
 "2026-11-30",
 12100000
 ],
@@ -3787,9 +3783,13 @@
 [
 "2026-12-28",
 12200000
+],
+[
+"2026-12-29",
+12200000
 ]
 ],
-"comms": 4154,
+"comms": 4153,
 "partages": 14700,
 "img": "thumbs/fruitfiles-deuxieme-famille.jpg"
 },
@@ -3809,10 +3809,6 @@
 "source": "TrendStudio, 15/11/2026",
 "hist": [
 [
-"2026-11-29",
-10400000
-],
-[
 "2026-11-30",
 10400000
 ],
@@ -3927,9 +3923,13 @@
 [
 "2026-12-28",
 10400000
+],
+[
+"2026-12-29",
+10400000
 ]
 ],
-"comms": 6280,
+"comms": 6279,
 "partages": 101600,
 "img": "thumbs/fruittuts-famille.jpg"
 },
@@ -3942,16 +3942,12 @@
 "fruits": 5,
 "compte": "@kerotiffec",
 "date": "18/10/2026",
-"likes": 680200,
+"likes": 680300,
 "resume": "Histoire de fruits IA (#aifruit). D'après la légende ; je n'ai pas encore vu la vidéo.",
 "lien": "https://www.tiktok.com/@kerotiffec/video/7697656298795486478",
 "statut": "À regarder",
 "source": "TrendStudio, 15/11/2026",
 "hist": [
-[
-"2026-11-29",
-10100000
-],
 [
 "2026-11-30",
 10100000
@@ -4067,9 +4063,13 @@
 [
 "2026-12-28",
 10300000
+],
+[
+"2026-12-29",
+10300000
 ]
 ],
-"comms": 3180,
+"comms": 3183,
 "partages": 22000,
 "img": "thumbs/kerotiffec-aistory.jpg"
 },
@@ -4082,17 +4082,13 @@
 "fruits": 5,
 "compte": "@fruitstory692",
 "date": "08/11/2026",
-"likes": 823400,
+"likes": 823600,
 "resume": "Drame de fruits IA récent (#fruitdrama). D'après la légende ; je n'ai pas encore vu la vidéo.",
 "lien": "https://www.tiktok.com/@fruitstory692/video/7705790443505732894",
 "statut": "À regarder",
 "source": "TrendStudio, 15/11/2026",
 "note": "Postée il y a une semaine, prend encore beaucoup de vues.",
 "hist": [
-[
-"2026-11-29",
-10000000
-],
 [
 "2026-11-30",
 10100000
@@ -4208,9 +4204,13 @@
 [
 "2026-12-28",
 10400000
+],
+[
+"2026-12-29",
+10400000
 ]
 ],
-"comms": 2376,
+"comms": 2380,
 "partages": 20400,
 "img": "thumbs/fruitstory692-drama.jpg"
 },
@@ -4231,10 +4231,6 @@
 "note": "Série : partie 1 en entier, suite si ça marche.",
 "hist": [
 [
-"2026-11-29",
-9300000
-],
-[
 "2026-11-30",
 9300000
 ],
@@ -4349,9 +4345,13 @@
 [
 "2026-12-28",
 9300000
+],
+[
+"2026-12-29",
+9300000
 ]
 ],
-"comms": 2909,
+"comms": 2908,
 "partages": 23500,
 "img": "thumbs/mayercartoon-argent-p1.jpg"
 },
@@ -4372,10 +4372,6 @@
 "note": "Compte français, à regarder en priorité pour le langage.",
 "hist": [
 [
-"2026-11-29",
-8800000
-],
-[
 "2026-11-30",
 8800000
 ],
@@ -4489,6 +4485,10 @@
 ],
 [
 "2026-12-28",
+8800000
+],
+[
+"2026-12-29",
 8800000
 ]
 ],
@@ -4513,10 +4513,6 @@
 "note": "Série : partie 1 en entier, suite si ça marche.",
 "hist": [
 [
-"2026-11-29",
-9000000
-],
-[
 "2026-11-30",
 9000000
 ],
@@ -4631,10 +4627,14 @@
 [
 "2026-12-28",
 9300000
+],
+[
+"2026-12-29",
+9300000
 ]
 ],
 "comms": 103800,
-"partages": 57500,
+"partages": 57600,
 "img": "thumbs/storyanim-apple-rain-p1.jpg"
 },
 {
@@ -4654,10 +4654,6 @@
 "note": "Série : partie 1 en entier, suite si ça marche.",
 "hist": [
 [
-"2026-11-29",
-8200000
-],
-[
 "2026-11-30",
 8200000
 ],
@@ -4772,9 +4768,13 @@
 [
 "2026-12-28",
 8200000
+],
+[
+"2026-12-29",
+8200000
 ]
 ],
-"comms": 4265,
+"comms": 4266,
 "partages": 11500,
 "img": "thumbs/seligaaqui-faux-amis-p1.jpg"
 },
@@ -4795,10 +4795,6 @@
 "note": "Série : partie 1 en entier, suite si ça marche.",
 "hist": [
 [
-"2026-11-29",
-7900000
-],
-[
 "2026-11-30",
 7900000
 ],
@@ -4912,6 +4908,10 @@
 ],
 [
 "2026-12-28",
+7900000
+],
+[
+"2026-12-29",
 7900000
 ]
 ],
@@ -4936,10 +4936,6 @@
 "note": "Série : partie 1 en entier, suite si ça marche.",
 "hist": [
 [
-"2026-11-29",
-7900000
-],
-[
 "2026-11-30",
 7900000
 ],
@@ -5054,9 +5050,13 @@
 [
 "2026-12-28",
 7900000
+],
+[
+"2026-12-29",
+7900000
 ]
 ],
-"comms": 1486,
+"comms": 1485,
 "partages": 12700,
 "img": "thumbs/darkpulse-triste-p1.jpg"
 }
