@@ -332,6 +332,13 @@
 "videos": 53,
 "date": "30/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1090,
+"jaime": 15940,
+"videos": 53,
+"date": "31/12/2026",
+"source": "robot"
 }
 ]
 }
@@ -482,7 +489,7 @@
 },
 {
 "titre": "Elle a fait passer une peluche pour son bébé… et elle l'a payé cher. Bien fait p…",
-"vues": 3493,
+"vues": 3496,
 "likes": 89,
 "comms": 1,
 "date": "26 oct.",
@@ -537,7 +544,7 @@
 },
 {
 "titre": "Il s'est dénoncé tout seul… Coupable ou pas ? 👇",
-"vues": 27800,
+"vues": 27900,
 "likes": 248,
 "comms": 0,
 "date": "20 oct.",
@@ -671,7 +678,7 @@
 "titre": "Partie 5 · Le bracelet l'a trahie 😳 La vidéo tourne, la Banane balance tout… et …",
 "vues": 756,
 "likes": 52,
-"comms": 0,
+"comms": 1,
 "date": "9 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7694604567543090464",
 "id": "7694604567543090464",
@@ -723,5 +730,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "30/12/2026 à 22:59"
+"maj": "31/12/2026 à 03:32"
 }
