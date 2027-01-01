@@ -339,6 +339,13 @@
 "videos": 53,
 "date": "31/12/2026",
 "source": "robot"
+},
+{
+"abonnes": 1090,
+"jaime": 15945,
+"videos": 53,
+"date": "01/01/2027",
+"source": "robot"
 }
 ]
 }
@@ -346,7 +353,7 @@
 "videos": [
 {
 "titre": "Partie 2 | Elle est sortie défendre sa mère… seule contre toute la bande 😳 Elle …",
-"vues": 3473,
+"vues": 3475,
 "likes": 78,
 "comms": 2,
 "date": "14 nov.",
@@ -357,7 +364,7 @@
 },
 {
 "titre": "Partie 1 : Elle la déteste à la maison… mais touche à sa sœur et t'es mort 😳",
-"vues": 2707,
+"vues": 2709,
 "likes": 44,
 "comms": 1,
 "date": "13 nov.",
@@ -379,7 +386,7 @@
 },
 {
 "titre": "Elle a volé la jeunesse de sa fille… puis son mari. Le pire, c'est la mère ou le…",
-"vues": 2933,
+"vues": 2934,
 "likes": 66,
 "comms": 1,
 "date": "5 nov.",
@@ -390,7 +397,7 @@
 },
 {
 "titre": "Ils ont tous couru après le dernier chargeur du monde… 😳 Vous auriez fait quoi à…",
-"vues": 2251,
+"vues": 2252,
 "likes": 39,
 "comms": 0,
 "date": "4 nov.",
@@ -412,7 +419,7 @@
 },
 {
 "titre": "Il a caché son vrai visage pour leur argent 😳 Vous auriez fait quoi à la place d…",
-"vues": 1601,
+"vues": 1602,
 "likes": 47,
 "comms": 2,
 "date": "2 nov.",
@@ -423,7 +430,7 @@
 },
 {
 "titre": "Elle a piqué le mari de sa fille… et sa fille était dans la salle. Quel conseil …",
-"vues": 1430,
+"vues": 1431,
 "likes": 32,
 "comms": 1,
 "date": "1 nov.",
@@ -434,7 +441,7 @@
 },
 {
 "titre": "Elle a donné un rein à son mari. Sa meilleure amie avait tout calculé. Vous feri…",
-"vues": 2372,
+"vues": 2373,
 "likes": 70,
 "comms": 1,
 "date": "31 oct.",
@@ -445,7 +452,7 @@
 },
 {
 "titre": "Sa meilleure amie a acheté SA robe de mariée… et l'a portée à son mariage 👇",
-"vues": 2837,
+"vues": 2838,
 "likes": 76,
 "comms": 2,
 "date": "30 oct.",
@@ -456,7 +463,7 @@
 },
 {
 "titre": "Elle souffle les bougies de sa nièce pour annoncer son mariage 💍 Nectarine a bie…",
-"vues": 5225,
+"vues": 5226,
 "likes": 127,
 "comms": 1,
 "date": "29 oct.",
@@ -467,7 +474,7 @@
 },
 {
 "titre": "Il pensait que la fourrière ne viendrait jamais 🚨 Poire a bien fait de l'appeler…",
-"vues": 3010,
+"vues": 3011,
 "likes": 43,
 "comms": 3,
 "date": "28 oct.",
@@ -489,7 +496,7 @@
 },
 {
 "titre": "Elle a fait passer une peluche pour son bébé… et elle l'a payé cher. Bien fait p…",
-"vues": 3503,
+"vues": 3508,
 "likes": 89,
 "comms": 1,
 "date": "26 oct.",
@@ -544,8 +551,8 @@
 },
 {
 "titre": "Il s'est dénoncé tout seul… Coupable ou pas ? 👇",
-"vues": 28000,
-"likes": 248,
+"vues": 28100,
+"likes": 250,
 "comms": 0,
 "date": "20 oct.",
 "lien": "https://www.tiktok.com/@dramaaverse/video/7698778397073345825",
@@ -730,5 +737,5 @@
 "ts": 1790954277
 }
 ],
-"maj": "31/12/2026 à 19:37"
+"maj": "01/01/2027 à 01:20"
 }
